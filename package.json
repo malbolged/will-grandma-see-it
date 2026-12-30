@@ -1,0 +1,1 @@
+{ "name": "will-grandma-see-it", "private": true, "type": "module", "license": "MIT", "scripts": { "test": "node --test --test-force-exit test/all.test.mjs" } }

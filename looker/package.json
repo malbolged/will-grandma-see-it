@@ -1,0 +1,17 @@
+{
+  "name": "looker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.27.0",
+    "core-js-bundle": "^3.40.0",
+    "postcss": "^8.5.0",
+    "@csstools/postcss-cascade-layers": "^5.0.0",
+    "lightningcss": "^1.29.0",
+    "@babel/core": "^7.28.0",
+    "@babel/preset-env": "^7.28.0"
+  }
+}

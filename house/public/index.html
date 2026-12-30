@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Will Grandma See It?</title>
+<meta name="description" content="Paste a link before you send it to the family. Real old browsers open it, and you see what each of them sees.">
+<meta property="og:title" content="Will Grandma See It?">
+<meta property="og:description" content="Real browsers from 2016 to today open your link and show you what your family sees.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/room.css">
+</head>
+<body>
+<header class="wall">
+  <h1><img src="/sampler.svg" alt="Will Grandma See It?" width="1010" height="470"></h1>
+  <p class="lead">Paste a link before you send it to the family. The browsers their old computers are stuck on will open it, and you see what they see.</p>
+  <form id="ask" action="/" method="get">
+    <label for="url">Link</label>
+    <input id="url" name="url" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="yoursite.com">
+    <button type="submit" id="go">Show the family</button>
+  </form>
+  <p id="note" role="status" aria-live="polite"></p>
+  <div id="lights" class="lights" aria-hidden="true"></div>
+  <p id="lightnote" class="lightnote"></p>
+  <div id="family" class="family"></div>
+</header>
+<div class="shelf"><div class="lip"></div></div>
+<main>
+  <section id="report" class="report" hidden></section>
+  <section class="tried">
+    <h2>Links the family has already tried</h2>
+    <p>Each was opened on a clean computer and saved. Pick one to put it on the mantelpiece.</p>
+    <ul id="gallery"></ul>
+  </section>
+  <section class="who">
+    <h2>Your own family</h2>
+    <p>Name them and choose the machine they still use. It is kept in this browser only.</p>
+    <div id="editor"></div>
+  </section>
+  <section id="rounds" class="rounds" hidden>
+    <h2>The morning round</h2>
+    <p>Every morning the agent wakes up, opens the links its owner cares about, and goes back to sleep. If somebody in the family has lost sight of one, it files a GitHub issue that names the script and the line.</p>
+    <ul id="diary"></ul>
+  </section>
+  <section class="how">
+    <h2>What really happens</h2>
+    <p>Old machines stop getting new browsers. Windows Vista ends at Chrome 49, a 2013 Mac at Chrome 67, a KitKat tablet at Chrome 81 and Windows 7 at Chrome 109. A <a href="https://fly.io/sprites">Fly.io Sprite</a> keeps 25 real Chromium builds, from 2016 to this month. Nothing is imitated: the old program itself opens your link.</p>
+    <p>Today’s browser goes first and its traffic is recorded. The others are played the same recording, so a difference comes from the browser and not from a changed page. Plain rules compare the words, the pixels and the crashes. No AI model decides who can see what.</p>
+    <p>When somebody cannot see the page, the agent tries more releases until it finds the one where it broke. It names the code to blame, rewrites the page in older words and opens it again in the same old browser. If that did not help, it says so.</p>
+    <p>Old browsers are full of holes, so opening strangers’ links in them is a bad idea on any computer you care about. This one holds no keys. After every link it is wiped back to a clean checkpoint.</p>
+    <h3>What it cannot tell you</h3>
+    <p>These are Linux builds, so fonts differ a little and iPads are not covered: Safari cannot run here. It looks at the first screen for a few seconds and does not press buttons or sign in. Adverts and trackers are left out. Some sites turn robots away, and then it says so.</p>
+    <p><a href="https://github.com/malbolged/will-grandma-see-it">Source code</a>. Built for Fly.io Hack-mas 2026.</p>
+  </section>
+</main>
+<script src="/room.js"></script>
+</body>
+</html>
